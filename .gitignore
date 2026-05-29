@@ -216,3 +216,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ignore raw data files and PDFs
+data/raw/
+*.pdf
+
+# Ignore Jupyter checkpoint files (hidden junk files)
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore environment variables (if you ever add API keys later)
+.env
+
+# Ignore Anaconda environments and project metadata
+anaconda_projects/
+.conda/
+.anaconda/
+env/
+venv/
+
+# Ignore Mac system files
+.DS_Store
+**/.DS_Store

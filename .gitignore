@@ -242,3 +242,6 @@ venv/
 # Ignore Mac system files
 .DS_Store
 **/.DS_Store
+
+# Ignore the Virtual Documents 
+.virtual_documents
